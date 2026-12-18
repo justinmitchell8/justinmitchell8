@@ -1,7 +1,7 @@
 ## Konnichiwa 👋
 
 <!--
-**justinmitchell8/justinmitchell8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**justinmitchell8/justinmitchell8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.**
 
 
 - 🔭 I’m currently working on my MD in high energy particle physics at Southern University A&M College
